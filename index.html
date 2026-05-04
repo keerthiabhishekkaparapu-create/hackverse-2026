@@ -999,6 +999,311 @@
       }
     }
 
+  
+    /* ===============================
+       FINAL MOBILE POSITION FIX
+       =============================== */
+
+    @media(max-width:768px){
+      html, body{
+        width:100%;
+        overflow-x:hidden;
+      }
+
+      .container{
+        width:92%;
+      }
+
+      .navbar{
+        position:fixed;
+        top:10px;
+        width:94%;
+        left:50%;
+        transform:translateX(-50%);
+        padding:10px 12px;
+        border-radius:18px;
+      }
+
+      .brand{
+        gap:9px;
+      }
+
+      .logo-mark{
+        width:38px;
+        height:38px;
+        border-radius:12px;
+        font-size:.9rem;
+      }
+
+      .brand span:last-child{
+        font-size:.95rem;
+        white-space:nowrap;
+      }
+
+      .hero{
+        min-height:auto;
+        padding:105px 0 48px;
+        display:block;
+      }
+
+      .hero-grid{
+        display:flex;
+        flex-direction:column;
+        gap:30px;
+        text-align:center;
+      }
+
+      .official-badge{
+        font-size:.72rem;
+        padding:8px 11px;
+        line-height:1.3;
+      }
+
+      .hero h1{
+        font-size:clamp(2.8rem, 16vw, 4.1rem);
+        line-height:.95;
+      }
+
+      .hero .lead{
+        font-size:.98rem;
+        margin:20px auto 18px;
+      }
+
+      .motto{
+        justify-content:center;
+        gap:9px;
+        margin:20px 0 26px;
+      }
+
+      .motto span{
+        font-size:.78rem;
+        padding:8px 10px;
+      }
+
+      .btns{
+        flex-direction:column;
+        gap:11px;
+      }
+
+      .btn{
+        width:100%;
+        justify-content:center;
+        padding:13px 18px;
+      }
+
+      .hero-panel{
+        width:100%;
+        max-width:390px;
+        margin:0 auto;
+        padding:14px;
+        border-radius:24px;
+        overflow:hidden;
+      }
+
+      .domain-orbit{
+        min-height:330px;
+        width:100%;
+        padding:18px;
+        border-radius:20px;
+        overflow:hidden;
+        transform:none !important;
+      }
+
+      .domain-orbit::before{
+        inset:10px;
+        border-radius:18px;
+      }
+
+      .domain-orbit::after{
+        width:68%;
+        height:68%;
+      }
+
+      .core-ring{
+        width:172px;
+        height:172px;
+      }
+
+      .core-ring::before{
+        width:128px;
+        height:128px;
+      }
+
+      .core-ring::after{
+        width:220px;
+        height:220px;
+      }
+
+      .core-text strong{
+        font-size:2.45rem;
+      }
+
+      .core-text small{
+        font-size:.48rem;
+        letter-spacing:1.8px;
+      }
+
+      .orbit-icon{
+        width:44px;
+        height:44px;
+        border-radius:14px;
+        font-size:1.12rem;
+      }
+
+      /* Mobile-perfect icon positions */
+      .o1{
+        top:5%;
+        left:50%;
+        transform:translateX(-50%) !important;
+      }
+
+      .o2{
+        top:28%;
+        right:3%;
+      }
+
+      .o3{
+        bottom:7%;
+        right:21%;
+      }
+
+      .o4{
+        bottom:7%;
+        left:21%;
+      }
+
+      .o5{
+        top:28%;
+        left:3%;
+      }
+
+      .o6{
+        top:5%;
+        right:15%;
+      }
+
+      .orbit-icon:hover{
+        transform:scale(1.08) !important;
+      }
+
+      .stats{
+        grid-template-columns:1fr;
+        gap:10px;
+        margin-top:14px;
+      }
+
+      .stat{
+        padding:12px;
+      }
+
+      .strip{
+        margin-top:18px;
+        grid-template-columns:1fr;
+      }
+
+      .section{
+        padding:64px 0;
+      }
+
+      .section-title{
+        margin-bottom:34px;
+      }
+
+      .section-title h2{
+        font-size:1.85rem;
+        line-height:1.18;
+      }
+
+      .section-title p{
+        font-size:.95rem;
+      }
+
+      .two-grid,
+      .domain-grid,
+      .fusion-panel,
+      .process,
+      .rules-grid,
+      .team-grid{
+        grid-template-columns:1fr !important;
+      }
+
+      .glass,
+      .domain,
+      .step,
+      .rule,
+      .register-box{
+        padding:22px;
+        border-radius:22px;
+      }
+
+      .domain{
+        min-height:auto;
+      }
+
+      .domain h3{
+        font-size:1.45rem;
+      }
+
+      .fusion-icons{
+        grid-template-columns:repeat(2, 1fr);
+      }
+
+      .fusion-icons div{
+        min-height:90px;
+        font-size:2rem;
+      }
+
+      .member{
+        max-width:100%;
+      }
+
+      .footer-grid{
+        flex-direction:column;
+        text-align:center;
+      }
+    }
+
+    @media(max-width:380px){
+      .hero h1{
+        font-size:2.65rem;
+      }
+
+      .hero-panel{
+        max-width:350px;
+      }
+
+      .domain-orbit{
+        min-height:305px;
+      }
+
+      .core-ring{
+        width:154px;
+        height:154px;
+      }
+
+      .core-ring::before{
+        width:116px;
+        height:116px;
+      }
+
+      .core-ring::after{
+        width:202px;
+        height:202px;
+      }
+
+      .orbit-icon{
+        width:40px;
+        height:40px;
+        font-size:1rem;
+      }
+
+      .o2{right:2%;top:29%}
+      .o5{left:2%;top:29%}
+      .o3{right:19%;bottom:6%}
+      .o4{left:19%;bottom:6%}
+      .o6{right:13%;top:5%}
+    }
+
   </style>
 </head>
 
@@ -1334,7 +1639,7 @@
     revealElements.forEach(el=>observer.observe(el));
   
     const orbitPanel = document.querySelector(".domain-orbit");
-    if(orbitPanel){
+    if(orbitPanel && window.innerWidth > 768){
       orbitPanel.addEventListener("mousemove", (e)=>{
         const rect = orbitPanel.getBoundingClientRect();
         const x = ((e.clientX - rect.left) / rect.width - 0.5) * 10;
